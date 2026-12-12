@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA L4 (22.03 GB VRAM)",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "dtype": "bfloat16 (zero quantization)",
+  "param_requires_grad": false,
+  "key_finding": "HuggingFace gradient_checkpointing silently skips in eval() mode (OOM at L=2048). Enabling model.train() (Qwen2 attention_dropout=0.0) + gradient_checkpointing_enable(use_reentrant=False) + streaming register_hook fits full 28-layer bf16 2-fwd+1-bwd AtP up to L=4096 in 20.51 GB on L4!",
+  "grad_ckpt_OFF": {
+    "len_512": {"status": "ok", "peak_allocated_gb": 16.95, "peak_reserved_gb": 17.18, "t_fwd_clean_s": 1.94, "t_fwd_corrupt_s": 0.166, "t_bwd_s": 0.192, "bwd_to_fwd_ratio": 1.15, "n_param_grads": 0, "n_act_grads_captured": 28},
+    "len_1024": {"status": "ok", "peak_allocated_gb": 19.79, "peak_reserved_gb": 20.15, "t_fwd_clean_s": 0.265, "t_fwd_corrupt_s": 0.272, "t_bwd_s": 0.337, "bwd_to_fwd_ratio": 1.24, "n_param_grads": 0, "n_act_grads_captured": 28},
+    "len_2048": {"status": "OOM"},
+    "len_3072": {"status": "OOM"}
+  },
+  "grad_ckpt_TRUE_train_mode_streaming_hook": {
+    "len_512": {"status": "ok", "peak_allocated_gb": 15.75, "peak_reserved_gb": 15.86, "t_fwd_s": 0.161, "t_bwd_s": 0.389, "bwd_to_fwd_ratio": 2.41, "n_param_grads": 0, "n_layers_grad_captured": 28},
+    "len_1024": {"status": "ok", "peak_allocated_gb": 16.44, "peak_reserved_gb": 16.75, "t_fwd_s": 0.269, "t_bwd_s": 0.53, "bwd_to_fwd_ratio": 1.97, "n_param_grads": 0, "n_layers_grad_captured": 28},
+    "len_2048": {"status": "ok", "peak_allocated_gb": 17.79, "peak_reserved_gb": 18.38, "t_fwd_s": 0.541, "t_bwd_s": 1.095, "bwd_to_fwd_ratio": 2.02, "n_param_grads": 0, "n_layers_grad_captured": 28},
+    "len_3072": {"status": "ok", "peak_allocated_gb": 19.16, "peak_reserved_gb": 20.28, "t_fwd_s": 0.824, "t_bwd_s": 1.727, "bwd_to_fwd_ratio": 2.09, "n_param_grads": 0, "n_layers_grad_captured": 28},
+    "len_4096": {"status": "ok", "peak_allocated_gb": 20.51, "peak_reserved_gb": 20.79, "t_fwd_s": 1.148, "t_bwd_s": 2.376, "bwd_to_fwd_ratio": 2.07, "n_param_grads": 0, "n_layers_grad_captured": 28}
+  }
+}

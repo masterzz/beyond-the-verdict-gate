@@ -1,0 +1,6 @@
+protocol/SAP_v4.9.1_checklist_B.sha256 -text
+*.json text eol=lf
+*.jsonl text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+SHA256SUMS.txt text eol=lf

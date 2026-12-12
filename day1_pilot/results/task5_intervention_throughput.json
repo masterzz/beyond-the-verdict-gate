@@ -1,0 +1,35 @@
+{
+  "gpu_name": "NVIDIA L4",
+  "gpu_vram_gb": 22.03,
+  "best_X_interv_tok_s": 145.5,
+  "B_null_upper_256_hours": 93.37,
+  "B_null_pilot_len_est_hours": 83.23,
+  "assumed_mean_pilot_gen_len": 228.2,
+  "tier4a_triggered_if_gt_14h": true,
+  "runs": {
+    "batch_4": {
+      "elapsed_sec": 18.85,
+      "decode_tok_per_sec": 54.3,
+      "peak_vram_gb": 15.34,
+      "status": "ok"
+    },
+    "batch_8": {
+      "elapsed_sec": 21.7,
+      "decode_tok_per_sec": 94.4,
+      "peak_vram_gb": 16.49,
+      "status": "ok"
+    },
+    "batch_16": {
+      "elapsed_sec": 28.15,
+      "decode_tok_per_sec": 145.5,
+      "peak_vram_gb": 18.78,
+      "status": "ok"
+    },
+    "batch_32": {
+      "status": "OOM"
+    },
+    "batch_64": {
+      "status": "OOM"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "max_arm_upper_rmst_bias_tokens": 0.0,
+  "note": "Check max_arm_upper_rmst_bias_tokens <= delta_tok / 2 (with delta_tok locked independently!).",
+  "by_arm": {
+    "C0a": {
+      "n": 100,
+      "n_with_eot": 99,
+      "censoring_rate_256": 0.01,
+      "mean_rmst_256": 32.72,
+      "spurious_rate_point": 0.0,
+      "spurious_wilson_95_ci": [
+        0.0,
+        0.0374
+      ],
+      "mean_post_eot_tokens_if_spurious": 0.0,
+      "upper_bound_rmst_bias_tokens": 0.0
+    },
+    "C3": {
+      "n": 100,
+      "n_with_eot": 90,
+      "censoring_rate_256": 0.15,
+      "mean_rmst_256": 80.93,
+      "spurious_rate_point": 0.0,
+      "spurious_wilson_95_ci": [
+        0.0,
+        0.0409
+      ],
+      "mean_post_eot_tokens_if_spurious": 0.0,
+      "upper_bound_rmst_bias_tokens": 0.0
+    },
+    "C7": {
+      "n": 100,
+      "n_with_eot": 100,
+      "censoring_rate_256": 0.0,
+      "mean_rmst_256": 25.66,
+      "spurious_rate_point": 0.0,
+      "spurious_wilson_95_ci": [
+        0.0,
+        0.037
+      ],
+      "mean_post_eot_tokens_if_spurious": 0.0,
+      "upper_bound_rmst_bias_tokens": 0.0
+    }
+  }
+}

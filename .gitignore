@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+r1_7b_tokenizer.json
+day1_pilot/kappa_recheck.json
+paper_figures/*.png
+paper_figures/table*.tex
+paper_figures/dryrun_preview/

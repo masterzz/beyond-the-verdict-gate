@@ -1,0 +1,109 @@
+{
+  "field": "rmst_tokens",
+  "arm_summary": {
+    "C3": {
+      "n_rollouts": 11520,
+      "mean_rmst": 99.006,
+      "mean_rmst_256_sens": 81.019,
+      "censoring_rate": 0.1165,
+      "censoring_flag_gt_15pct": false,
+      "P_stop_64": 0.7102,
+      "P_stop_128": 0.7483,
+      "P_stop_256": 0.8298,
+      "P_stop_384": 0.8835
+    },
+    "C7": {
+      "n_rollouts": 11520,
+      "mean_rmst": 71.943,
+      "mean_rmst_256_sens": 62.105,
+      "censoring_rate": 0.0561,
+      "censoring_flag_gt_15pct": false,
+      "P_stop_64": 0.7961,
+      "P_stop_128": 0.8309,
+      "P_stop_256": 0.8994,
+      "P_stop_384": 0.9439
+    }
+  },
+  "coprimary_6_holm": {
+    "1a_C7_minus_C3": {
+      "n_items": 180,
+      "estimate_tokens": -27.063,
+      "se_tokens": 3.515,
+      "ci95_boot": [
+        -33.936,
+        -20.404
+      ],
+      "ci90_tost": [
+        -32.857,
+        -21.3
+      ],
+      "tost_pass": false,
+      "predicted_direction": -1,
+      "direction_matches_prediction": true,
+      "p_perm_two_sided": 0.0001,
+      "p_perm_one_sided": 0.0001,
+      "cross_family_homogeneity": {
+        "family_means": {
+          "linear_equation": -57.666,
+          "modular_arithmetic": -1.003,
+          "inverse_arithmetic": -22.518
+        },
+        "same_sign": true,
+        "delta_max_obs": 56.663,
+        "delta_max_90_upper": 67.55,
+        "homogeneity_gate_pass": false
+      },
+      "p_holm_perm": 0.0001,
+      "holm_sig_0_05": true,
+      "confirmed_L1_item": true
+    }
+  },
+  "key_secondary": {},
+  "nested_wrong_magnitude_small_minus_large": {
+    "n_items": 0
+  },
+  "falsification_3_length_prior_IUT": {
+    "evaluable": false
+  },
+  "reused_2x2_extension": {
+    "n_items": 0
+  },
+  "sensitivity_rmst_256_coprimary": {
+    "1a_C7_minus_C3": {
+      "n_items": 180,
+      "estimate_tokens": -18.914,
+      "se_tokens": 2.675,
+      "ci95_boot": [
+        -24.212,
+        -13.615
+      ],
+      "ci90_tost": [
+        -23.308,
+        -14.553
+      ],
+      "tost_pass": false,
+      "predicted_direction": -1,
+      "direction_matches_prediction": true,
+      "p_perm_two_sided": 0.0001,
+      "p_perm_one_sided": 0.0001,
+      "cross_family_homogeneity": {
+        "family_means": {
+          "linear_equation": -45.224,
+          "modular_arithmetic": 5.551,
+          "inverse_arithmetic": -17.067
+        },
+        "same_sign": false,
+        "delta_max_obs": 50.775,
+        "delta_max_90_upper": 58.278,
+        "homogeneity_gate_pass": false
+      },
+      "p_holm_perm": 0.0001,
+      "holm_sig_0_05": true,
+      "confirmed_L1_item": true
+    }
+  },
+  "sensitivity_rmst_256_2x2": {
+    "n_items": 0
+  },
+  "exact_tokenizer_max_token_diff": 0
+}

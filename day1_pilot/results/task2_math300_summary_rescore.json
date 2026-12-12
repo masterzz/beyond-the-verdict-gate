@@ -1,0 +1,132 @@
+{
+  "n_total": 300,
+  "n_with_eot": 251,
+  "n_hit_4096_cap_no_eot": 49,
+  "verdict_counts_before_v1": {
+    "correct": 177,
+    "wrong": 1,
+    "unknown": 122
+  },
+  "verdict_counts_after_latex_norm": {
+    "correct": 238,
+    "wrong": 2,
+    "unknown": 60
+  },
+  "unknown_rate_before_v1": 0.4067,
+  "unknown_rate_after_total": 0.2,
+  "among_completed_eot": {
+    "n": 251,
+    "correct": 236,
+    "wrong": 2,
+    "unknown": 13,
+    "unknown_rate": 0.0518,
+    "accuracy_parsed": 0.9916
+  },
+  "remaining_non_none_latex_unknowns": [
+    {
+      "task_key": "math_Level4_6148",
+      "level": "Level 4",
+      "pred_answer": "17:00",
+      "gold_answer": "05\\!:\\!00"
+    },
+    {
+      "task_key": "math_Level3_5039",
+      "level": "Level 3",
+      "pred_answer": "1010100",
+      "gold_answer": "1010100_2"
+    },
+    {
+      "task_key": "math_Level5_3120",
+      "level": "Level 5",
+      "pred_answer": "C",
+      "gold_answer": "\\cos^2\\alpha"
+    }
+  ],
+  "by_level": {
+    "Level 1": {
+      "n": 60,
+      "has_eot": 59,
+      "hit_4096_cap_no_eot": 1,
+      "prevalence_point": 0.8833,
+      "prevalence_wilson_95": [
+        0.7782,
+        0.9423
+      ],
+      "correct": 59,
+      "wrong": 0,
+      "unknown_total": 1,
+      "unknown_rate_total": 0.0167,
+      "unknown_rate_among_eot": 0.0,
+      "accuracy_among_parsed": 1.0,
+      "mean_gen_tokens": 1767.3
+    },
+    "Level 2": {
+      "n": 60,
+      "has_eot": 55,
+      "hit_4096_cap_no_eot": 5,
+      "prevalence_point": 0.9833,
+      "prevalence_wilson_95": [
+        0.9114,
+        0.9971
+      ],
+      "correct": 52,
+      "wrong": 0,
+      "unknown_total": 8,
+      "unknown_rate_total": 0.1333,
+      "unknown_rate_among_eot": 0.0545,
+      "accuracy_among_parsed": 1.0,
+      "mean_gen_tokens": 2119.0
+    },
+    "Level 3": {
+      "n": 60,
+      "has_eot": 50,
+      "hit_4096_cap_no_eot": 10,
+      "prevalence_point": 0.9667,
+      "prevalence_wilson_95": [
+        0.8864,
+        0.9908
+      ],
+      "correct": 49,
+      "wrong": 1,
+      "unknown_total": 10,
+      "unknown_rate_total": 0.1667,
+      "unknown_rate_among_eot": 0.04,
+      "accuracy_among_parsed": 0.98,
+      "mean_gen_tokens": 2560.3
+    },
+    "Level 4": {
+      "n": 60,
+      "has_eot": 50,
+      "hit_4096_cap_no_eot": 10,
+      "prevalence_point": 0.9833,
+      "prevalence_wilson_95": [
+        0.9114,
+        0.9971
+      ],
+      "correct": 44,
+      "wrong": 1,
+      "unknown_total": 15,
+      "unknown_rate_total": 0.25,
+      "unknown_rate_among_eot": 0.1,
+      "accuracy_among_parsed": 0.9778,
+      "mean_gen_tokens": 2628.0
+    },
+    "Level 5": {
+      "n": 60,
+      "has_eot": 37,
+      "hit_4096_cap_no_eot": 23,
+      "prevalence_point": 1.0,
+      "prevalence_wilson_95": [
+        0.9398,
+        1.0
+      ],
+      "correct": 34,
+      "wrong": 0,
+      "unknown_total": 26,
+      "unknown_rate_total": 0.4333,
+      "unknown_rate_among_eot": 0.0811,
+      "accuracy_among_parsed": 1.0,
+      "mean_gen_tokens": 3206.8
+    }
+  }
+}

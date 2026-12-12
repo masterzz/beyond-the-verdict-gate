@@ -1,0 +1,40 @@
+{
+  "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+    "eot_token_ids": [151649],
+    "think_open_ids": [151648],
+    "generation_prompt_tail": "<｜begin▁of▁sentence｜><｜User｜>Solve 2x + 3 = 11.<｜Assistant｜><think>\n",
+    "probes_tokens": {
+      "period_nl_eot": ["Therefore", ",", " x", " =", " ", "4", ".\n", "</think>"],
+      "period_nlnl_eot": ["Therefore", ",", " x", " =", " ", "4", ".\n\n", "</think>"],
+      "period_nlnl_wait": ["Therefore", ",", " x", " =", " ", "4", ".\n\n", "Wait", ",", " let", " me", " check", "."],
+      "nl_id": ["\n"],
+      "nlnl_id": ["\n\n"]
+    },
+    "probes_ids": {
+      "period_nl_eot": [54815, 11, 856, 284, 220, 19, 624, 151649],
+      "period_nlnl_eot": [54815, 11, 856, 284, 220, 19, 382, 151649],
+      "period_nlnl_wait": [54815, 11, 856, 284, 220, 19, 382, 14190, 11, 1077, 752, 1779, 13],
+      "nl_id": [198],
+      "nlnl_id": [271]
+    }
+  },
+  "Qwen/Qwen3-8B": {
+    "eot_token_ids": [151668],
+    "think_open_ids": [151667],
+    "generation_prompt_tail": "<|im_start|>user\nSolve 2x + 3 = 11.<|im_end|>\n<|im_start|>assistant\n",
+    "probes_tokens": {
+      "period_nl_eot": ["Therefore", ",", " x", " =", " ", "4", ".\n", "</think>"],
+      "period_nlnl_eot": ["Therefore", ",", " x", " =", " ", "4", ".\n\n", "</think>"],
+      "period_nlnl_wait": ["Therefore", ",", " x", " =", " ", "4", ".\n\n", "Wait", ",", " let", " me", " check", "."],
+      "nl_id": ["\n"],
+      "nlnl_id": ["\n\n"]
+    },
+    "probes_ids": {
+      "period_nl_eot": [54815, 11, 856, 284, 220, 19, 624, 151668],
+      "period_nlnl_eot": [54815, 11, 856, 284, 220, 19, 382, 151668],
+      "period_nlnl_wait": [54815, 11, 856, 284, 220, 19, 382, 14190, 11, 1077, 752, 1779, 13],
+      "nl_id": [198],
+      "nlnl_id": [271]
+    }
+  }
+}

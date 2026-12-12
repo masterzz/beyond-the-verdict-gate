@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-08 01:38:40",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "dtype": "bfloat16",
+  "eot_id": 151649,
+  "tau_max": 384,
+  "torch": "2.14.0+cu130",
+  "vllm": "0.34.0",
+  "transformers": "5.22.2",
+  "gpu": "NVIDIA L4",
+  "vram_gb": 22.03
+}

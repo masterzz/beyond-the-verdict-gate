@@ -1,0 +1,33 @@
+{
+  "template_version": "v4.9.1_natural_r1_end_aligned",
+  "pool_counts": {
+    "D_probe_train": 360,
+    "D_probe_cal": 120,
+    "D_gate": 180,
+    "D_discover": 150,
+    "D_confirm": 210
+  },
+  "total_base_items": 1020,
+  "gate_vs_confirm_balance": {
+    "n_digits": {
+      "smd": 0.0746,
+      "pass_smd_lt_0_10": true
+    },
+    "n_steps": {
+      "smd": 0.0,
+      "pass_smd_lt_0_10": true
+    },
+    "difficulty": {
+      "smd": 0.0174,
+      "pass_smd_lt_0_10": true
+    },
+    "disjoint_ids": true,
+    "family_mix_exact_match": true,
+    "all_passed": true
+  },
+  "pilot_20_records": 320,
+  "pilot_max_est_token_diff": 0,
+  "zero_digit_and_op_verified": true,
+  "zero_verdict_leak_in_filler_verified": true,
+  "terminal_verdict_end_aligned_verified": true
+}

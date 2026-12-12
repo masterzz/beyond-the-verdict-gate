@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-07 05:56:55",
+  "python": "3.13.16",
+  "torch": "2.14.0+cu130",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "gpu_name": "NVIDIA L4",
+  "gpu_vram_gb": 22.03,
+  "vllm": "0.34.0",
+  "transformers": "5.22.2",
+  "datasets": "4.8.5",
+  "sympy": "1.14.0"
+}

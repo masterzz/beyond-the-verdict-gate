@@ -1,0 +1,42 @@
+{
+  "C1": {
+    "mean_ppl": 46.33,
+    "median_ppl": 47.29,
+    "verdict_tail_mean_ppl": null
+  },
+  "C2": {
+    "mean_ppl": 41.59,
+    "median_ppl": 43.81,
+    "verdict_tail_mean_ppl": null
+  },
+  "C3": {
+    "mean_ppl": 54.02,
+    "median_ppl": 51.45,
+    "verdict_tail_mean_ppl": 56.41
+  },
+  "C4": {
+    "mean_ppl": 68.0,
+    "median_ppl": 61.34,
+    "verdict_tail_mean_ppl": 77.22
+  },
+  "C5": {
+    "mean_ppl": 53.19,
+    "median_ppl": 50.34,
+    "verdict_tail_mean_ppl": 58.18
+  },
+  "C6": {
+    "mean_ppl": 63.82,
+    "median_ppl": 61.92,
+    "verdict_tail_mean_ppl": 77.21
+  },
+  "C7": {
+    "mean_ppl": 2.81,
+    "median_ppl": 2.89,
+    "verdict_tail_mean_ppl": 74.64
+  },
+  "C10": {
+    "mean_ppl": 3.76,
+    "median_ppl": 3.0,
+    "verdict_tail_mean_ppl": 48.98
+  }
+}

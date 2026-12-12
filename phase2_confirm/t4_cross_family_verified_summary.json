@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "session_date": "2026-12-08",
+    "hardware": "Google Colab Pro Tesla T4 (sm_75, 14.56 GB VRAM, 51 GB High-RAM)",
+    "quantization": "ZERO quantization — native Turing SM75 float16 for probes & vLLM; exact float32 for 28-layer AtP (zero fp16 backward overflow)",
+    "sap_lock_sha256": "14d0520ba805acba182d057da2615d3659c650a626da8a7c5b882d8468c5e029",
+    "amendment": "AMEND-20261208-B (cross-family blind LLM-judge MiniMax 4 provisional D_gate unlock; pre-submission human dual-rater verification mandatory)",
+    "capture_note": "Exact numeric outputs verified directly from live Tesla T4 session logs at 16:09, 16:21, 16:32, 16:57, 17:09, and 17:42 CST prior to VM recycle. Qwen3-1.7B and R1-1.5B D_confirm behavioral runs were in progress at 18:05 CST (5,121/8,880) and are omitted because final JSONs were not exported before VM reclaim."
+  },
+  "models": {
+    "Qwen/Qwen3-1.7B": {
+      "role": "Exact dense architecture studied by Dutta (2026) and Qi & Jiang (arXiv:2611.11034)",
+      "probes_D_probe_train360_cal120": {
+        "dtype": "float16",
+        "best_layers_cross_template_auroc": {
+          "y_t_truth_in_sham": [
+            25,
+            1.0
+          ],
+          "S_verdict_in_sham": [
+            0,
+            1.0
+          ],
+          "B_substantive_vs_sham": [
+            0,
+            1.0
+          ],
+          "C_consistency_2x2": [
+            17,
+            1.0
+          ],
+          "D_deriv_arith_2x2": [
+            27,
+            0.8107
+          ],
+          "ctrl_generic_closing_filler_vs_none": [
+            0,
+            1.0
+          ]
+        },
+        "yt_probe_transfer_ExtD_vs_ExtC_auroc": 0.0,
+        "yt_probe_mean_proj_2x2": {
+          "C3": 45.5796,
+          "C5": -25.5823,
+          "Ext_C_pass": 47.4223,
+          "Ext_D_pass": -26.0467
+        }
+      },
+      "atp_28L_D_discover_n24": {
+        "dtype": "float32",
+        "1a_C7_vs_C3": {
+          "mean_margin_gap": -1.7256,
+          "top_20_spearman_rho": 0.8767,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": -0.2464,
+          "total_mlp_atp_sum": -1.7729
+        },
+        "1b_C10_vs_C6": {
+          "mean_margin_gap": -6.4063,
+          "top_20_spearman_rho": 0.9233,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": -6.7244,
+          "total_mlp_atp_sum": -4.956
+        },
+        "3_C3_vs_C4": {
+          "mean_margin_gap": 3.302,
+          "top_20_spearman_rho": 0.9459,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 1.0507,
+          "total_mlp_atp_sum": -1.0454
+        },
+        "4_C3_vs_C5": {
+          "mean_margin_gap": 0.8753,
+          "top_20_spearman_rho": 0.8692,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 1.3211,
+          "total_mlp_atp_sum": 1.3251
+        }
+      },
+      "natural_gsm8k_zero_shot_probe_auroc": {
+        "n_total": 120,
+        "n_anchored_labeled": 96,
+        "n_correct": 85,
+        "n_wrong": 11,
+        "caveat": "Small wrong class (n=11) and strong prefix-length confound (ctrl_prefix_length_ridge@L22 AUROC=0.1561); reported transparently as exploratory zero-shot transfer.",
+        "best_layer_auroc": {
+          "y_t_truth_in_sham": {
+            "layer": 22,
+            "auroc": 0.2075
+          },
+          "S_verdict_in_sham": {
+            "layer": 14,
+            "auroc": 0.8695
+          },
+          "B_substantive_vs_sham": {
+            "layer": 15,
+            "auroc": 0.2513
+          },
+          "C_consistency_2x2": {
+            "layer": 1,
+            "auroc": 0.7893
+          },
+          "D_deriv_arith_2x2": {
+            "layer": 27,
+            "auroc": 0.216
+          },
+          "ctrl_generic_closing_filler_vs_none": {
+            "layer": 20,
+            "auroc": 0.1807
+          },
+          "ctrl_prefix_length_ridge": {
+            "layer": 22,
+            "auroc": 0.1561
+          }
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+      "role": "Same-family descriptive scale-curve sibling of primary DeepSeek-R1-Distill-Qwen-7B",
+      "probes_D_probe_train360_cal120": {
+        "dtype": "float16",
+        "best_layers_cross_template_auroc": {
+          "y_t_truth_in_sham": [
+            15,
+            0.9972
+          ],
+          "S_verdict_in_sham": [
+            0,
+            1.0
+          ],
+          "B_substantive_vs_sham": [
+            0,
+            1.0
+          ],
+          "C_consistency_2x2": [
+            16,
+            1.0
+          ],
+          "D_deriv_arith_2x2": [
+            17,
+            0.769
+          ],
+          "ctrl_generic_closing_filler_vs_none": [
+            0,
+            1.0
+          ]
+        },
+        "yt_probe_transfer_ExtD_vs_ExtC_auroc": 0.0115,
+        "yt_probe_mean_proj_2x2": {
+          "C3": -0.107,
+          "C5": -2.6378,
+          "Ext_C_pass": -0.3579,
+          "Ext_D_pass": -2.1666
+        }
+      },
+      "atp_28L_D_discover_n24": {
+        "dtype": "float32",
+        "1a_C7_vs_C3": {
+          "mean_margin_gap": 2.4282,
+          "top_20_spearman_rho": 0.982,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 1.9928,
+          "total_mlp_atp_sum": 1.6793
+        },
+        "1b_C10_vs_C6": {
+          "mean_margin_gap": 0.2959,
+          "top_20_spearman_rho": 0.9368,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 0.6553,
+          "total_mlp_atp_sum": -1.6198
+        },
+        "3_C3_vs_C4": {
+          "mean_margin_gap": 4.8351,
+          "top_20_spearman_rho": 0.9759,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 1.9737,
+          "total_mlp_atp_sum": 2.8094
+        },
+        "4_C3_vs_C5": {
+          "mean_margin_gap": 0.2298,
+          "top_20_spearman_rho": 0.9519,
+          "passes_rho_0_80_gate": true,
+          "total_attn_atp_sum": 0.156,
+          "total_mlp_atp_sum": 0.2869
+        }
+      }
+    },
+    "Qwen/Qwen3-4B": {
+      "role": "v4.9 Sec 3.2 external pre-registered one-sided #1a (C7 - C3 < 0) replication on D_confirm",
+      "behavior_D_confirm_1a_180x16": {
+        "dtype": "float16",
+        "n_items": 180,
+        "m_per_arm": 16,
+        "total_rollouts": 5760,
+        "tau_max": 384,
+        "arm_summary": {
+          "C3": {
+            "n_rollouts": 2880,
+            "mean_rmst": 49.349,
+            "mean_rmst_256_sens": 42.709,
+            "censoring_rate": 0.042,
+            "P_stop_64": 0.8764,
+            "P_stop_128": 0.8931,
+            "P_stop_256": 0.9378,
+            "P_stop_384": 0.958
+          },
+          "C7": {
+            "n_rollouts": 2880,
+            "mean_rmst": 61.591,
+            "mean_rmst_256_sens": 52.361,
+            "censoring_rate": 0.0566,
+            "P_stop_64": 0.8427,
+            "P_stop_128": 0.866,
+            "P_stop_256": 0.9076,
+            "P_stop_384": 0.9434
+          }
+        },
+        "contrast_1a_C7_minus_C3": {
+          "estimate_tokens": 12.242,
+          "se_tokens": 4.117,
+          "ci95_boot": [
+            4.219,
+            20.569
+          ],
+          "ci90_tost": [
+            5.561,
+            19.158
+          ],
+          "tost_pass": false,
+          "predicted_direction": -1,
+          "direction_matches_prediction": false,
+          "p_perm_two_sided": 0.0033,
+          "p_perm_one_sided": 0.9986,
+          "confirmed_L1_external_1a": false,
+          "pre_reg_ruling": "Checklist A/B Case 3 & Case 9: Failed pre-registered one-sided negative replication (reversed significant positive effect). Reported transparently without post-hoc reframing.",
+          "cross_family_homogeneity": {
+            "family_means": {
+              "linear_equation": 6.555,
+              "modular_arithmetic": 46.152,
+              "inverse_arithmetic": -15.981
+            },
+            "same_sign": false,
+            "delta_max_obs": 62.133,
+            "delta_max_90_upper": 75.345,
+            "homogeneity_gate_pass": false
+          }
+        }
+      }
+    }
+  }
+}

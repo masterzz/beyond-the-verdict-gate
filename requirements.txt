@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+tokenizers>=0.20
+sympy>=1.12
+# GPU execution only (zero-quantization bf16/fp16/fp32 inference & AtP):
+# torch>=2.4
+# transformers>=4.46
+# vllm>=0.6
+# datasets>=2.20

@@ -1,0 +1,1044 @@
+{
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "n_train_items": 360,
+  "n_cal_items": 120,
+  "best_layers_cross_template_auroc": {
+    "y_t_truth_in_sham": [
+      15,
+      1.0
+    ],
+    "S_verdict_in_sham": [
+      0,
+      1.0
+    ],
+    "B_substantive_vs_sham": [
+      0,
+      1.0
+    ],
+    "C_consistency_2x2": [
+      16,
+      1.0
+    ],
+    "D_deriv_arith_2x2": [
+      19,
+      0.8455
+    ],
+    "ctrl_generic_closing_filler_vs_none": [
+      0,
+      1.0
+    ]
+  },
+  "yt_probe_transfer_ExtD_vs_ExtC_auroc": 0.0097,
+  "yt_probe_mean_proj_2x2": {
+    "C3": 3.2247,
+    "C5": -1.0422,
+    "Ext_C_pass": 2.9449,
+    "Ext_D_pass": -0.2329
+  },
+  "delta_stop_cal_mean_by_cell": {
+    "C0a": -6.5911,
+    "C1": -5.4043,
+    "C10": -12.3343,
+    "C3": -9.3618,
+    "C4": -11.5182,
+    "C5": -8.9276,
+    "C6": -11.169,
+    "C7": -8.9069,
+    "Ext_C_pass": -9.3379,
+    "Ext_D_pass": -8.9831
+  },
+  "ctrl_prefix_length_cal_r2_by_layer": [
+    0.9589,
+    0.9664,
+    0.9839,
+    0.9816,
+    0.9934,
+    0.995,
+    0.9968,
+    0.9897,
+    0.9836,
+    0.9726,
+    0.967,
+    0.9301,
+    0.9635,
+    0.9633,
+    0.9406,
+    0.9218,
+    0.8943,
+    0.903,
+    0.9151,
+    0.9563,
+    0.9633,
+    0.9721,
+    0.9673,
+    0.9688,
+    0.9386,
+    0.9684,
+    0.9759,
+    0.9021
+  ],
+  "ref_layer_for_cosine": 0,
+  "ref_scales_sj": {
+    "y_t_truth_in_sham": {
+      "layer": 15,
+      "iqr": 5.81457,
+      "sd": 3.6377,
+      "median_abs": 2.90719
+    },
+    "S_verdict_in_sham": {
+      "layer": 0,
+      "iqr": 1.88018,
+      "sd": 0.88738,
+      "median_abs": 0.99749
+    },
+    "B_substantive_vs_sham": {
+      "layer": 0,
+      "iqr": 4.04702,
+      "sd": 2.06657,
+      "median_abs": 1.89264
+    },
+    "C_consistency_2x2": {
+      "layer": 16,
+      "iqr": 5.89308,
+      "sd": 3.2642,
+      "median_abs": 2.45633
+    },
+    "D_deriv_arith_2x2": {
+      "layer": 19,
+      "iqr": 3.36771,
+      "sd": 2.21745,
+      "median_abs": 2.21162
+    },
+    "ctrl_generic_closing_filler_vs_none": {
+      "layer": 0,
+      "iqr": 2.71136,
+      "sd": 2.30903,
+      "median_abs": 2.57756
+    },
+    "ctrl_prefix_length_ridge": {
+      "layer": 0,
+      "iqr": 1.14641,
+      "sd": 0.95978,
+      "median_abs": 0.89154
+    }
+  },
+  "subspace_cosine_matrix_at_ref_layer": {
+    "y_t_truth_in_sham": {
+      "y_t_truth_in_sham": 1.0,
+      "S_verdict_in_sham": 0.0118,
+      "B_substantive_vs_sham": -0.033,
+      "C_consistency_2x2": 0.1488,
+      "D_deriv_arith_2x2": -0.109,
+      "ctrl_generic_closing_filler_vs_none": -0.0094,
+      "ctrl_prefix_length_ridge": -0.0437
+    },
+    "S_verdict_in_sham": {
+      "y_t_truth_in_sham": 0.0118,
+      "S_verdict_in_sham": 1.0,
+      "B_substantive_vs_sham": 0.0325,
+      "C_consistency_2x2": -0.0241,
+      "D_deriv_arith_2x2": 0.0192,
+      "ctrl_generic_closing_filler_vs_none": -0.0592,
+      "ctrl_prefix_length_ridge": -0.0019
+    },
+    "B_substantive_vs_sham": {
+      "y_t_truth_in_sham": -0.033,
+      "S_verdict_in_sham": 0.0325,
+      "B_substantive_vs_sham": 1.0,
+      "C_consistency_2x2": -0.0057,
+      "D_deriv_arith_2x2": 0.0291,
+      "ctrl_generic_closing_filler_vs_none": -0.5736,
+      "ctrl_prefix_length_ridge": -0.0153
+    },
+    "C_consistency_2x2": {
+      "y_t_truth_in_sham": 0.1488,
+      "S_verdict_in_sham": -0.0241,
+      "B_substantive_vs_sham": -0.0057,
+      "C_consistency_2x2": 1.0,
+      "D_deriv_arith_2x2": -0.6572,
+      "ctrl_generic_closing_filler_vs_none": 0.0919,
+      "ctrl_prefix_length_ridge": -0.0517
+    },
+    "D_deriv_arith_2x2": {
+      "y_t_truth_in_sham": -0.109,
+      "S_verdict_in_sham": 0.0192,
+      "B_substantive_vs_sham": 0.0291,
+      "C_consistency_2x2": -0.6572,
+      "D_deriv_arith_2x2": 1.0,
+      "ctrl_generic_closing_filler_vs_none": -0.1053,
+      "ctrl_prefix_length_ridge": -0.0081
+    },
+    "ctrl_generic_closing_filler_vs_none": {
+      "y_t_truth_in_sham": -0.0094,
+      "S_verdict_in_sham": -0.0592,
+      "B_substantive_vs_sham": -0.5736,
+      "C_consistency_2x2": 0.0919,
+      "D_deriv_arith_2x2": -0.1053,
+      "ctrl_generic_closing_filler_vs_none": 1.0,
+      "ctrl_prefix_length_ridge": 0.2602
+    },
+    "ctrl_prefix_length_ridge": {
+      "y_t_truth_in_sham": -0.0437,
+      "S_verdict_in_sham": -0.0019,
+      "B_substantive_vs_sham": -0.0153,
+      "C_consistency_2x2": -0.0517,
+      "D_deriv_arith_2x2": -0.0081,
+      "ctrl_generic_closing_filler_vs_none": 0.2602,
+      "ctrl_prefix_length_ridge": 1.0
+    }
+  },
+  "per_layer_metrics": {
+    "y_t_truth_in_sham": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 0.5821,
+        "within_item_paired_acc": 0.5917
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 0.6207,
+        "within_item_paired_acc": 0.625
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 0.6278,
+        "within_item_paired_acc": 0.6167
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 0.6566,
+        "within_item_paired_acc": 0.675
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 0.8895,
+        "within_item_paired_acc": 0.975
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 0.9696,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 0.959,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 0.906,
+        "within_item_paired_acc": 0.9667
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 0.9895,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 0.9787,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 0.9896,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 0.9981,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 0.9995,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 0.9874,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 0.9988,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 0.9996,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 0.9996,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 0.9997,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 0.999,
+        "within_item_paired_acc": 1.0
+      }
+    ],
+    "S_verdict_in_sham": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      }
+    ],
+    "B_substantive_vs_sham": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      }
+    ],
+    "C_consistency_2x2": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 0.5295,
+        "within_item_paired_acc": 0.6167
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 0.5438,
+        "within_item_paired_acc": 0.725
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 0.5452,
+        "within_item_paired_acc": 0.6417
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 0.6772,
+        "within_item_paired_acc": 0.975
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 0.8908,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 0.9498,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 0.963,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 0.9574,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 0.9884,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 0.9925,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 0.9945,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 0.9973,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 0.9985,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 0.9931,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 0.9982,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 0.9996,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      }
+    ],
+    "D_deriv_arith_2x2": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 0.5589,
+        "within_item_paired_acc": 0.6417
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 0.5664,
+        "within_item_paired_acc": 0.7083
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 0.5748,
+        "within_item_paired_acc": 0.6917
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 0.5858,
+        "within_item_paired_acc": 0.6917
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 0.6085,
+        "within_item_paired_acc": 0.8667
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 0.6241,
+        "within_item_paired_acc": 0.85
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 0.6061,
+        "within_item_paired_acc": 0.8833
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 0.5959,
+        "within_item_paired_acc": 0.8833
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 0.6194,
+        "within_item_paired_acc": 0.9083
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 0.6353,
+        "within_item_paired_acc": 0.925
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 0.7038,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 0.6914,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 0.7074,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 0.6809,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 0.7344,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 0.7004,
+        "within_item_paired_acc": 0.9833
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 0.7066,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 0.8159,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 0.7766,
+        "within_item_paired_acc": 0.9833
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 0.8455,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 0.7939,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 0.7351,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 0.709,
+        "within_item_paired_acc": 0.9833
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 0.7047,
+        "within_item_paired_acc": 0.9833
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 0.7105,
+        "within_item_paired_acc": 0.9917
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 0.7392,
+        "within_item_paired_acc": 0.975
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 0.7857,
+        "within_item_paired_acc": 0.9833
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 0.7432,
+        "within_item_paired_acc": 0.9583
+      }
+    ],
+    "ctrl_generic_closing_filler_vs_none": [
+      {
+        "layer": 0,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 1,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 2,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 3,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 4,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 5,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 6,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 7,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 8,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 9,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 10,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 11,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 12,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 13,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 14,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 15,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 16,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 17,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 18,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 19,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 20,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 21,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 22,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 23,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 24,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 25,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 26,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      },
+      {
+        "layer": 27,
+        "cal_cross_template_auroc": 1.0,
+        "within_item_paired_acc": 1.0
+      }
+    ]
+  }
+}
